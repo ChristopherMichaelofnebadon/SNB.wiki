@@ -1,4 +1,4 @@
-Achieving Excellence Together (AET)
+**Achieving Excellence Together (AET)**
 
 Purpose: workplace culture & employee experience uplift.
 
@@ -8,7 +8,9 @@ Tools: Employee Experience Hub, recognition programs, career branding.
 
 Relation to the 18: Closest overlap is with Energize our Team items like Professional Development & Training Strategy and BAS5 – IT Talent Acquisition, Onboarding & Retention. Those are narrower, tactical. AET is broader — a cultural umbrella, not a single project.
 
-Modernization of SNB.ca
+
+
+**Modernization of SNB.ca**
 
 Purpose: client-facing digital transformation.
 
@@ -16,13 +18,16 @@ Focus: human-centered design, accessibility, payments, digital ID, continuous im
 
 Relation to the 18: Resonates with Optimize Experience initiatives like CS IIH Service Catalog Enhancement, M365 Program, and CXM Program Strategy. But Modernization of SNB.ca is broader and public-facing — the 18 are more internal process / tech optimization.
 
-Help Us Transform Government (HIAB – Together)
+
+**Help Us Transform Government (HIAB – Together)**
 
 Purpose: government-wide reform based on How It All Broke.
 
 Focus: transparency, accountability, systemic fixes, cultural change.
 
 Relation to the 18: This is outside SNB’s internal initiative bucket. It’s the macro-transformation layer. The 18 items are micro-projects that could slot under this bigger umbrella if the province aligned them with HIAB principles.
+
+
 
 
 1. Strategic Portfolio Management – Part 1 – Program Buildup
