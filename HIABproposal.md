@@ -15,9 +15,9 @@ This prong introduces an AI-powered system for assessing initiatives acts, polic
 
  
 
-[Governance Education / Uplift](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SitePages/education.aspx)
+[Education / Uplift-Governance](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SitePages/education.aspx)
 
-[Governance](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABgovernance)
+[Education](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABeducation)
 Education ensures that decision-makers and public servants understand how to recognize bad assumptions, falseness infiltration, and truth detachment.  This prong builds “nobility of mind” by reconnecting governance to principles of stewardship, accountability, and constitutional grounding, equipping the servants of the public to act with clarity.
 
  
