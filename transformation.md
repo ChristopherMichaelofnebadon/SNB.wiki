@@ -19,6 +19,7 @@ It frames the need for change, situates HIAB report as within broader modernizat
 It outlines how bad assumptions, detachment from facts, and broken processes led to a loss of trust and effectiveness in government. This report is the factual springboard: it identifies what went wrong so that remedies can be designed with clarity and precision.
 
 [HIAB Proposal](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SitePages/HIAB-Proposal.aspx)
+
 [Proposal](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABproposal)
 The HIAB Proposal is the corrective blueprint. It takes the lessons from “How It All Broke” and applies them through a structured, three-pronged solution:
 
