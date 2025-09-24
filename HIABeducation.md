@@ -21,20 +21,35 @@ Obstructions - resistance
 Common Logical Fallacies
 Strawman Fallacy: Misrepresenting someone's argument to make it easier to attack.
 Appeal to Authority (Argumentum ad Verecundiam): Asserting that a claim is true because an authority or expert said it, without presenting supporting evidence.
+
 Ad Hominem: Attacking the person making the argument rather than the argument itself.
+
 Slippery Slope: Arguing that a minor action will lead to major and sometimes ludicrous consequences.
+
 False Dichotomy (False Dilemma): Presenting two options as the only possibilities when more options exist.
+
 Circular Reasoning (Begging the Question): When the conclusion of an argument is used as a premise of the same argument.
+
 Hasty Generalization: Making a broad generalization based on a small or unrepresentative sample.
+
 Red Herring: Introducing irrelevant material to the argument to distract and lead away from the point being made.
+
 Post Hoc Ergo Propter Hoc (False Cause): Assuming that because one event followed another, it was also caused by it.
+
 Appeal to Emotion (Argumentum ad Passiones): Manipulating an emotional response in place of a valid or compelling argument.
+
 Bandwagon (Appeal to Popularity): Arguing that something is true or right because it is popular.
+
 Equivocation (Ambiguity): Using a word with multiple meanings and switching the meanings halfway through the argument.
+
 Tu Quoque (You Too): Responding to criticism by accusing the other person of the same problem or something comparable.
+
 Appeal to Ignorance (Argumentum ad Ignorantiam): Arguing that a proposition is true because it has not yet been proven false (or vice versa).
+
 False Equivalence: Asserting that two situations are equivalent when they are not.
-These fallacies can undermine arguments and impede constructive critical thinking. Identifying them is crucial for evaluating the validity and strength of claims.
+
+These fallacies can undermine arguments and impede constructive critical thinking. Identifying them is crucial for evaluating the validity and strength 
+of claims.
 
 
 
