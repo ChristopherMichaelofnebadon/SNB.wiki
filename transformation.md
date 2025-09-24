@@ -23,11 +23,11 @@ It outlines how bad assumptions, detachment from facts, and broken processes led
 [Proposal](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABproposal)
 The HIAB Proposal is the corrective blueprint. It takes the lessons from “How It All Broke” and applies them through a structured, three-pronged solution:
 
-Analysis
+[Analysis](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABaianalysis)
 
-Education
+[Education](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABeducation)
 
-Dialogue
+[Dialogue](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABdialogue)
 
 This document is a practical framework that can be implemented within government initiatives, policy and legislation to rebuild integrity, coherence, and alignment with higher principles of good governance.
 Emergent approach - continuous learning and innovation of this initiative itself.
@@ -37,11 +37,9 @@ It starts with a Dialogue introspective of the initiative itself to ensure a bed
 
  
 
- 
 
 Initiative listings - the published initiatives list allows for a quick overview of all of them and how to engage and collaborate.
 This supports transparency, 
-
  
 
 Analysis queue/results - what are we going to put through the process, see what has been processed
@@ -49,7 +47,6 @@ Analysis queue/results - what are we going to put through the process, see what 
 How is it working?
 Refine the process
 New lenses/analysis
-
  
 
 Supporting infrastructure - this allows the work to be organized
