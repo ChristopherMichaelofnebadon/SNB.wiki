@@ -4,15 +4,17 @@ HIAB-Proposal
 
 HIAB Proposal
 The HIAB Proposal is the corrective blueprint. It takes the lessons from “How It All Broke” and applies them through a structured, three-pronged solution: analysis, education, and dialogue. This document is not just theoretical—it’s designed as a practical framework that can be implemented within government initiatives to rebuild integrity, coherence, and alignment with higher governance principles.
-
-
+The education component shows you what good governance looks like or is supposed/already known to be.
+The Ai Analysis shows the gaps/where it falls short and why.
+The dialogue is what ties it all together bringing higher governance principles together with analysis.  
+A freamework how to engage maturely, not falling into well known traps that break down dialogue. 
  
 
 [AI Analysis Lens & Extractions](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SitePages/AIAnalysis.aspx)
 
 [AI Analysis](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABaianalysis)
 This prong introduces an AI-powered system for assessing initiatives acts, policies, and decisions against constitutional, fiduciary, and moral standards. By using structured “lenses,” it extracts where assumptions, contradictions, or ideological biases distort truth. The goal is to create a repeatable, transparent method of surfacing reality for governance.
-
+due diligance to for no assumptions, reality, truth, good governance aligned.
  
 
 [Education / Uplift-Governance](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SitePages/education.aspx)
