@@ -7,26 +7,26 @@ A key line from the initiative is
   “collaborative governance, agile operations, and a culture of continuous learning and innovation”
 
 
-It frames the need for change, situates issues raised by the "how it all broke" report as within broader modernization efforts, and shows why grounding decisions in reality rather than assumptions is critical. 
-With this in mandate i bring forward a solution that provides fundational governace concepts and principles that will keep us, the servants of the public align with truth, accountability, and service. 
+It frames the need for change, situates issues raised by the "how it all broke" report as within broader government initiative efforts, and shows why grounding decisions in "reality" rather than "assumptions" is critical. 
+With this in mandate i bring forward a solution that provides foundational governance concepts and principles that will keep us, the servants of the public, aligned with truth, accountability, and service. 
 
-The “How It All Broke,” report authored by Kelly Lamrock, is the foundational analysis of for this initiative and identifies areas of  systemic failure. 
+The “How It All Broke,” report authored by Kelly Lamrock, is the foundational analysis of this initiative and identifies areas of  systemic failure. 
 [How It All Broke Report](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SiteAssets/Forms/AllItems.aspx?id=/teams/SNBArchitectureCoE-CC/SiteAssets/SitePages/Transformation-Initiative%282%29/Help-Us-Transform-Government---Aidez-nous-%C3%A0-transformer-le-gouvernement.pdf&parent=/teams/SNBArchitectureCoE-CC/SiteAssets/SitePages/Transformation-Initiative%282%29)
 
 
-This report outlines how bad assumptions, detachment from facts, and broken processes led to a loss of trust and effectiveness in government. This report is the factual springboard: it identifies what went wrong so that remedies can be designed with clarity and precision.
+This report outlines how bad assumptions, detachment from facts, and broken processes led to a loss of trust and effectiveness in government. This report is the factual springboard: it identifies what went wrong so that remedies can be aligned with reality.
 
 
+This HIAB Proposal is the corrective blueprint. It takes the lessons from “How It All Broke” and applies them through a structured, three-pronged solution:
 [Proposal](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABproposal)
-The HIAB Proposal is the corrective blueprint. It takes the lessons from “How It All Broke” and applies them through a structured, three-pronged solution:
 
-[Analysis](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABaianalysis)
+-[Analysis](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABaianalysis)
 
-[Education](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABeducation)
+-[Education](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABeducation)
 
-[Dialogue](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABdialogue)
+-[Dialogue](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABdialogue)
 
-This document is a practical framework that can be implemented within government initiatives, policy and legislation to rebuild integrity, coherence, and alignment with higher principles of good governance.
+The proposal is a his document is a practical framework that can be implemented within government initiatives, policy and legislation to rebuild integrity, coherence, and alignment with higher principles of good governance.
 Emergent approach - continuous learning and innovation of this initiative itself.
  
 
