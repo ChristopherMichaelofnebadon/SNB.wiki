@@ -1,8 +1,7 @@
-Transformation Initiative
+**Transformation Initiative**
 
 
-
-The [Transformation Initiative snb](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SiteAssets/Forms/AllItems.aspx?id=/teams/SNBArchitectureCoE-CC/SiteAssets/SitePages/Transformation-Initiative%282%29/Help-Us-Transform-Government---Aidez-nous-%C3%A0-transformer-le-gouvernement.pdf&parent=/teams/SNBArchitectureCoE-CC/SiteAssets/SitePages/Transformation-Initiative%282%29) is the starting point for understanding how government can realign with truth, accountability, and service. 
+This Transformation Initiative is asking for proposals on how improve government in many areas. 
 
 A key line from the initiative is 
   “collaborative governance, agile operations, and a culture of continuous learning and innovation”
@@ -10,14 +9,14 @@ A key line from the initiative is
 
 It frames the need for change, situates HIAB report as within broader modernization efforts, and shows why grounding decisions in reality rather than assumptions is critical.  From here, you can branch into the key source material and the proposed solution.
 
- 
+realign with truth, accountability, and service. 
+
 
 [How It All Broke Report](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SiteAssets/Forms/AllItems.aspx?id=/teams/SNBArchitectureCoE-CC/SiteAssets/SitePages/Transformation-Initiative%282%29/Help-Us-Transform-Government---Aidez-nous-%C3%A0-transformer-le-gouvernement.pdf&parent=/teams/SNBArchitectureCoE-CC/SiteAssets/SitePages/Transformation-Initiative%282%29)
 “How It All Broke,” authored by Kelly Lamrock, is the foundational analysis of systemic failure. 
 
- 
 
-It outlines how bad assumptions, detachment from facts, and broken processes led to a loss of trust and effectiveness in government. This report is the factual springboard: it identifies what went wrong so that remedies can be designed with clarity and precision.
+This report outlines how bad assumptions, detachment from facts, and broken processes led to a loss of trust and effectiveness in government. This report is the factual springboard: it identifies what went wrong so that remedies can be designed with clarity and precision.
 
 [HIAB Proposal snb](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SitePages/HIAB-Proposal.aspx)
 
