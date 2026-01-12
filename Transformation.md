@@ -5,7 +5,7 @@ This Transformation Initiative is asking for proposals on how improve government
 
 A key line from the initiative is 
   “collaborative governance, agile operations, and a culture of continuous learning and innovation”
-
+[click here to see the initiative memo](https://github.com/ChristopherMichaelofnebadon/SNB/blob/main/transformation%20initiative.pdf)
 
 It frames the need for change, situates issues raised by the "how it all broke" report as within broader government initiative efforts, and shows why grounding decisions in "reality" rather than "assumptions" is critical. 
 With this in mandate i bring forward a solution that provides foundational governance concepts and principles that will keep us, the servants of the public, aligned with truth, accountability, and service. 
