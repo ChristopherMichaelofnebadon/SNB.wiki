@@ -1,8 +1,5 @@
 HIAB-Proposal
 
-
-
-HIAB Proposal
 The HIAB Proposal is the corrective blueprint. It takes the lessons from “How It All Broke” and applies them through a structured, three-pronged solution: analysis, education, and dialogue. This document is not just theoretical—it’s designed as a practical framework that can be implemented within government initiatives to rebuild integrity, coherence, and alignment with higher governance principles.
 The education component shows you what good governance looks like or is supposed/already known to be.
 The Ai Analysis shows the gaps/where it falls short and why.
