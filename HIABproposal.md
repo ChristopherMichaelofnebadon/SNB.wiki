@@ -7,21 +7,21 @@ The dialogue is what ties it all together bringing higher governance principles 
 A freamework how to engage maturely, not falling into well known traps that break down dialogue. 
  
 
-[AI Analysis Lens & Extractions](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SitePages/AIAnalysis.aspx)
+[AI Analysis Lens & Extractions(SNB)](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SitePages/AIAnalysis.aspx)
 
 [AI Analysis](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABaianalysis)
 This prong introduces an AI-powered system for assessing initiatives acts, policies, and decisions against constitutional, fiduciary, and moral standards. By using structured “lenses,” it extracts where assumptions, contradictions, or ideological biases distort truth. The goal is to create a repeatable, transparent method of surfacing reality for governance.
 due diligance to for no assumptions, reality, truth, good governance aligned.
  
 
-[Education / Uplift-Governance](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SitePages/education.aspx)
+[Education / Uplift-Governance(SNB)](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SitePages/education.aspx)
 
 [Education](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIAB_education)
 Education ensures that decision-makers and public servants understand how to recognize bad assumptions, falseness infiltration, and truth detachment.  This prong builds “nobility of mind” by reconnecting governance to principles of stewardship, accountability, and constitutional grounding, equipping the servants of the public to act with clarity.
 
  
 
-[Dialogue Infrastructure](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SitePages/dialogue.aspx)
+[Dialogue Infrastructure(SNB)](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SitePages/dialogue.aspx)
 
 [Dialogue](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABdialogue)
 Communicating effectively is foundational for allowing collaboration and engagement with this initiative and for it to be successful. 
