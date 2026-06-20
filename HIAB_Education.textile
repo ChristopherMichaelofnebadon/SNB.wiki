@@ -1,3 +1,5 @@
+"back to proposal":https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABproposal
+
 Governance is the non-negotiable foundation of public institutions — if people in government can’t define or practice governance, everything else (learning programs, emergent practices, policy experiments) sits on shaky assumptions and invites confusion or abuse. That failure is systemic: it’s not just a training gap, it’s a legitimacy gap. Fixing it starts with an uncompromising curriculum that teaches the core elements (accountability, rule of law, fiduciary duty, transparency, procedural fairness, roles & responsibilities, and stewardship) and makes them practical — not theoretical — for every role in the system.
 
 
