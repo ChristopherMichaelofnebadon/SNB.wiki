@@ -23,6 +23,6 @@ Education ensures that decision-makers and public servants understand how to rec
 
 [Dialogue Infrastructure(SNB)](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SitePages/dialogue.aspx)
 
-[Dialogue](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABdialogue)
+[Dialogue](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIAB-dialogue)
 Communicating effectively is foundational for allowing collaboration and engagement with this initiative and for it to be successful. 
 This prong creates space for safe structured dialogue—inside government and with the public—where truths can be aired, perspectives shared, assumptions challenged, and remedies co-created.  It shifts culture away from deflection and silence, toward open conversation that empowers correction and progress.
