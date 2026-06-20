@@ -1,3 +1,5 @@
+"back to proposal":https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABproposal
+
 *Education applied*
 Safe methods of Engagement and Collaboration
 AI assisted frameworks
