@@ -9,7 +9,7 @@ A freamework how to engage maturely, not falling into well known traps that brea
 
 [AI Analysis Lens & Extractions(SNB)](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SitePages/AIAnalysis.aspx)
 
-[AI Analysis](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABaianalysis)
+[AI Analysis](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIAB-ai-analysis)
 This prong introduces an AI-powered system for assessing initiatives acts, policies, and decisions against constitutional, fiduciary, and moral standards. By using structured “lenses,” it extracts where assumptions, contradictions, or ideological biases distort truth. The goal is to create a repeatable, transparent method of surfacing reality for governance.
 due diligance to for no assumptions, reality, truth, good governance aligned.
  
