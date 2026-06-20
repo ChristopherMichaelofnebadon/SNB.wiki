@@ -16,7 +16,7 @@ due diligance to for no assumptions, reality, truth, good governance aligned.
 
 [Education / Uplift-Governance](https://gnbg.sharepoint.com/teams/SNBArchitectureCoE-CC/SitePages/education.aspx)
 
-[Education](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABeducation)
+[Education](https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIAB_education)
 Education ensures that decision-makers and public servants understand how to recognize bad assumptions, falseness infiltration, and truth detachment.  This prong builds “nobility of mind” by reconnecting governance to principles of stewardship, accountability, and constitutional grounding, equipping the servants of the public to act with clarity.
 
  
