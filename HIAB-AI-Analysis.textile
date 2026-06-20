@@ -1,3 +1,4 @@
+"back to proposal":https://github.com/ChristopherMichaelofnebadon/SNB/wiki/HIABproposal
 
 This prong introduces AI-driven constructs to analyze "items" like  acts, policies, initiatives and decisions to ensure alignment with constitutional, fiduciary, and moral standards. 
 By using structured “lenses”, it extracts where assumptions, contradictions, or ideological biases distorting truth. 
